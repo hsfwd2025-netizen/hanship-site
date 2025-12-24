@@ -1,0 +1,37 @@
+<!-- NAV (center menu + right language + sticky) -->
+    <nav class="navbar navbar-expand-lg bg-white sticky-top py-2">
+        <div class="container">
+
+            <!-- Left: Logo -->
+            <a class="navbar-brand" href="/">
+                <img src="/assets/img/hanship_logo.png" alt="Hanship" class="logo">
+            </a>
+
+            <!-- Mobile Toggle -->
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="nav">
+
+                <!-- Center: Menu -->
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a id="nav-home" data-page="index.html" href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a id="nav-services" data-page="services.html" href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a id="nav-contact" data-page="contact.html" href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+
+                <!-- Right: Language select -->
+                <div class="d-flex align-items-center lang">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none">
+<path d="M7 0C10.866 0 14 3.13401 14 7C14 10.6679 11.1787 13.675 7.58789 13.9736V14H6.58789V13.9863C2.91377 13.773 0 10.7276 0 7C0 3.13401 3.13401 0 7 0ZM4.68555 10C4.84153 10.5568 5.03748 11.0559 5.2627 11.4814C5.70536 12.3176 6.18079 12.7422 6.58789 12.9102V10H4.68555ZM7.58789 12.8242C7.95205 12.6148 8.35599 12.1998 8.73633 11.4814C8.96157 11.0559 9.15732 10.5567 9.31348 10H7.58789V12.8242ZM1.80469 10C2.47051 11.1506 3.50659 12.0589 4.75098 12.5625C4.28489 11.8889 3.90572 11.0114 3.65137 10H1.80469ZM10.3496 10C10.0951 11.0117 9.71441 11.8888 9.24805 12.5625C10.4928 12.059 11.5293 11.1508 12.1953 10H10.3496ZM1.21387 5.41211C1.07536 5.91799 1 6.45017 1 7C1 7.70143 1.12157 8.37432 1.34277 9H3.44824C3.34839 8.36625 3.29395 7.695 3.29395 7C3.29395 6.4538 3.32797 5.92231 3.39062 5.41211H1.21387ZM7.58789 9H9.53809C9.64556 8.37771 9.70605 7.70583 9.70605 7C9.70605 6.44746 9.66999 5.91558 9.60254 5.41211H7.58789V9ZM10.6094 5.41211C10.672 5.92233 10.7061 6.4538 10.7061 7L10.7012 7.36035C10.6859 7.92737 10.6343 8.47645 10.5518 9H12.6572C12.8784 8.37432 13 7.70143 13 7C13 6.45017 12.9246 5.91799 12.7861 5.41211H10.6094ZM4.39844 5.41211C4.33109 5.91563 4.29395 6.44744 4.29395 7C4.29395 7.70579 4.35461 8.37769 4.46191 9H6.58789V5.41211H4.39844ZM4.75098 1.43652C3.36112 1.99892 2.23028 3.06654 1.58594 4.41211H3.55664C3.80659 3.22642 4.22239 2.20011 4.75098 1.43652ZM7.58789 4.41211H9.41895C9.25015 3.68785 9.01582 3.04655 8.73633 2.51855C8.35584 1.79989 7.95216 1.38414 7.58789 1.1748V4.41211ZM9.24707 1.43652C9.776 2.20029 10.1943 3.22584 10.4443 4.41211H12.4141C11.7695 3.06599 10.6377 1.99873 9.24707 1.43652ZM6.58789 1.08887C6.18071 1.25677 5.70548 1.68218 5.2627 2.51855C4.98324 3.04657 4.74864 3.68781 4.58008 4.41211H6.58789V1.08887Z" fill="black"/>
+</svg>
+                    <select class="form-select form-select-sm" style="width:100px;"
+                            onchange="changeLang(this.value)" id="langSelector">
+                        <option value="en">English</option>
+                        <option value="ko">Korean</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </nav>

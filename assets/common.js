@@ -250,7 +250,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     // 클릭 → 구글 폼 열기
     floatingBtn.addEventListener("click", () => {
-        window.open("https://forms.gle/dCBKmksmaMhy8TfU9", "_blank");
+        window.open("https://mail.google.com/mail/?view=cm&fs=1&to=admin@hsfwd.com", "_blank");
     });
 
     // PC: 마우스 올리면 다시 표시
